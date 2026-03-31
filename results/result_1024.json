@@ -1,0 +1,39 @@
+{
+  "model_id": "RetentionLabs/TTT-Linear-350M-Base-Books-2k",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 1024,
+  "target_len": 128,
+  "total_text_tokens": 2452,
+  "context_preview": "concerns,” said Darcy, in a less tranquil tone, and with a heightened colour. “Who that knows what his misfortunes have been can help feeling an interest in him?” “His misfortunes!” repeated Darcy, co...",
+  "target_preview": "with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. Wickham, his cruelty towards whom he had not atte...",
+  "prefill_repeats_sec": [
+    3.5770526669803075,
+    2.9671259580063634,
+    2.6546774589805864,
+    2.4945880830055103,
+    2.538525290990947
+  ],
+  "prefill_latency_sec": 2.8463938915927427,
+  "prefill_latency_ms": 2846.393891592743,
+  "prefill_latency_ms_per_token": 2.779681534758538,
+  "prefill_padded_len": 1024,
+  "target_avg_loss": 2.6062026023864746,
+  "target_perplexity": 13.54750777529645,
+  "tokens_scored": 128,
+  "padded_total_len": 1152,
+  "pad_len": 0,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    516.2113207919756,
+    527.7641315409855,
+    488.6991106669884
+  ],
+  "decode_latency_total_sec_for_target": 510.8915209999832,
+  "decode_latency_total_ms_for_target": 510891.5209999832,
+  "decode_latency_sec_per_token": 3.9913400078123686,
+  "decode_latency_ms_per_token": 3991.3400078123686,
+  "decode_tokens": 128.0,
+  "generated_text_preview": ", were too much for her. She was too much agitated\nto think of anything else. She rose from her seat, and, going to the\nwindow, threw herself upon the bed, and burst into tears.\n\n\n\n\nCHAPTER XXVIII.\n\n\nThe next morning, after breakfast, Elizabeth was again alone with her\nhusband. He was sitting in the library, reading a letter, and she\nstopped him, saying,--\n\n“I have something to say to you, sir.”\n\nHe started, and looked at her with surprise.\n\n“What is it"
+}

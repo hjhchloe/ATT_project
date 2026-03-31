@@ -1,0 +1,39 @@
+{
+  "model_id": "EleutherAI/pythia-410m-deduped",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 100,
+  "target_len": 128,
+  "total_text_tokens": 2271,
+  "context_preview": " offer of marriage from Mr. Darcy! that he should have been in love with her for so many months! so much in love as to wish to marry her in spite of all the objections which had made him prevent his f...",
+  "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+  "prefill_repeats_sec": [
+    0.13675608301127795,
+    0.1397099170135334,
+    0.1393263750069309,
+    0.13790754199726507,
+    0.1373764579911949
+  ],
+  "prefill_latency_sec": 0.13821527500404046,
+  "prefill_latency_ms": 138.21527500404045,
+  "prefill_latency_ms_per_token": 1.3821527500404045,
+  "prefill_padded_len": 112,
+  "target_avg_loss": 3.0442683696746826,
+  "target_perplexity": 20.994665248700077,
+  "tokens_scored": 128,
+  "padded_total_len": 240,
+  "pad_len": 12,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    23.627493291991414,
+    24.394935332995374,
+    25.144326374997036
+  ],
+  "decode_latency_total_sec_for_target": 24.38891833332794,
+  "decode_latency_total_ms_for_target": 24388.91833332794,
+  "decode_latency_sec_per_token": 0.19053842447912453,
+  "decode_latency_ms_per_token": 190.53842447912453,
+  "decode_tokens": 128.0,
+  "generated_text_preview": ", ungrateful, unpardonable\npride, was too much for him to be satisfied with this. He was\ndisappointed in his friend, and he was disappointed in himself. He\ncould not, therefore, marry her. He could not, therefore, marry her\nsister. He could not, therefore, marry her brother. He could not,\ntherefore, marry her sister’s brother. He could not marry her sister’s\nbrother’s sister. He could not marry her sister’s brother’s sister.\nHe could not marry her sister’s brother’s sister."
+}

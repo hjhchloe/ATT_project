@@ -1,0 +1,39 @@
+{
+  "model_id": "state-spaces/mamba-370m-hf",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 200,
+  "target_len": 128,
+  "total_text_tokens": 2271,
+  "context_preview": " wishes for your health and happiness.” And with these words he hastily left the room, and Elizabeth heard him the next moment open the front door and quit the house. The tumult of her mind was now pa...",
+  "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+  "prefill_repeats_sec": [
+    1.2823704999973415,
+    1.347398375000921,
+    1.4361122919981426,
+    1.5973702499977662,
+    1.4761810000018158
+  ],
+  "prefill_latency_sec": 1.4278864833991975,
+  "prefill_latency_ms": 1427.8864833991975,
+  "prefill_latency_ms_per_token": 7.139432416995987,
+  "prefill_padded_len": 208,
+  "target_avg_loss": 2.8274168968200684,
+  "target_perplexity": 16.90174543578688,
+  "tokens_scored": 128,
+  "padded_total_len": 336,
+  "pad_len": 8,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    1.47164870800043,
+    1.4643128749994503,
+    1.6876575839996804
+  ],
+  "decode_latency_total_sec_for_target": 1.5412063889998535,
+  "decode_latency_total_ms_for_target": 1541.2063889998535,
+  "decode_latency_sec_per_token": 1.5412063889998535,
+  "decode_latency_ms_per_token": 1541.2063889998535,
+  "decode_tokens": 1.0,
+  "generated_text_preview": ""
+}

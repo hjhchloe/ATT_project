@@ -1,0 +1,39 @@
+{
+  "model_id": "state-spaces/mamba-370m-hf",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 2048,
+  "target_len": 128,
+  "total_text_tokens": 2271,
+  "context_preview": " family obstacles which judgment had always opposed to inclination, were dwelt on with a warmth which seemed due to the consequence he was wounding, but was very unlikely to recommend his suit. In spi...",
+  "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+  "prefill_repeats_sec": [
+    11.50947004200134,
+    11.380070416998933,
+    11.359905040997546,
+    11.902319708002324,
+    11.673362374996941
+  ],
+  "prefill_latency_sec": 11.565025516599416,
+  "prefill_latency_ms": 11565.025516599417,
+  "prefill_latency_ms_per_token": 5.646985115527059,
+  "prefill_padded_len": 2048,
+  "target_avg_loss": 2.763606071472168,
+  "target_perplexity": 15.85692116338992,
+  "tokens_scored": 128,
+  "padded_total_len": 2176,
+  "pad_len": 0,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    1860.387234457994,
+    1908.9130091250045,
+    1811.0618844169949
+  ],
+  "decode_latency_total_sec_for_target": 1860.1207093333312,
+  "decode_latency_total_ms_for_target": 1860120.709333331,
+  "decode_latency_sec_per_token": 14.53219304166665,
+  "decode_latency_ms_per_token": 14532.19304166665,
+  "decode_tokens": 128.0,
+  "generated_text_preview": " pride, had been the\noccasion of all this. He had been the cause of her being so much\ndisappointed, and she had been the cause of his being so much\ndisappointed. She had been the cause of his being so much discontented\nwith himself, and she had been the cause of his being so much discontented\nwith himself. She had been the cause of his being so much discontented\nwith himself, and she had been the cause of his being so much discontented\nwith himself. She had been the cause of his being so much di"
+}

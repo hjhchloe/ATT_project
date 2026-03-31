@@ -1,0 +1,37 @@
+{
+  "model_id": "state-spaces/mamba-370m-hf",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 100,
+  "target_len": 128,
+  "total_text_tokens": 2271,
+  "context_preview": " offer of marriage from Mr. Darcy! that he should have been in love with her for so many months! so much in love as to wish to marry her in spite of all the objections which had made him prevent his f...",
+  "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+  "prefill_repeats_sec": [
+    0.950036082999759,
+    0.9279905410003266,
+    0.9460311249995357,
+    0.9977241250007864,
+    0.9402547910003705
+  ],
+  "prefill_latency_sec": 0.9524073330001557,
+  "prefill_latency_ms": 952.4073330001556,
+  "prefill_latency_ms_per_token": 9.524073330001556,
+  "prefill_padded_len": 112,
+  "target_avg_loss": 2.8785202503204346,
+  "target_perplexity": 17.787932008559203,
+  "tokens_scored": 128,
+  "padded_total_len": 240,
+  "pad_len": 12,
+  "decode_repeats_total_sec": [
+    193.7924580100016,
+    206.5357433329973,
+    195.46143863099678
+  ],
+  "decode_latency_total_sec_for_target": 198.59654665799857,
+  "decode_latency_total_ms_for_target": 198596.54665799858,
+  "decode_latency_sec_per_token": 1.5515355207656139,
+  "decode_latency_ms_per_token": 1551.535520765614,
+  "decode_tokens": 128
+}

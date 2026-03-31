@@ -1,0 +1,254 @@
+[
+  {
+    "source_file": "result_100.json",
+    "content": {
+      "model_id": "EleutherAI/pythia-410m-deduped",
+      "text_file": "2500_tokens.txt",
+      "device": "cpu",
+      "seed": 42,
+      "context_len": 100,
+      "target_len": 128,
+      "total_text_tokens": 2271,
+      "context_preview": " offer of marriage from Mr. Darcy! that he should have been in love with her for so many months! so much in love as to wish to marry her in spite of all the objections which had made him prevent his f...",
+      "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+      "prefill_repeats_sec": [
+        0.13675608301127795,
+        0.1397099170135334,
+        0.1393263750069309,
+        0.13790754199726507,
+        0.1373764579911949
+      ],
+      "prefill_latency_sec": 0.13821527500404046,
+      "prefill_latency_ms": 138.21527500404045,
+      "prefill_latency_ms_per_token": 1.3821527500404045,
+      "prefill_padded_len": 112,
+      "target_avg_loss": 3.0442683696746826,
+      "target_perplexity": 20.994665248700077,
+      "tokens_scored": 128,
+      "padded_total_len": 240,
+      "pad_len": 12,
+      "decode_mode": "generate",
+      "decode_repeats_total_sec": [
+        23.627493291991414,
+        24.394935332995374,
+        25.144326374997036
+      ],
+      "decode_latency_total_sec_for_target": 24.38891833332794,
+      "decode_latency_total_ms_for_target": 24388.91833332794,
+      "decode_latency_sec_per_token": 0.19053842447912453,
+      "decode_latency_ms_per_token": 190.53842447912453,
+      "decode_tokens": 128.0,
+      "generated_text_preview": ", ungrateful, unpardonable\npride, was too much for him to be satisfied with this. He was\ndisappointed in his friend, and he was disappointed in himself. He\ncould not, therefore, marry her. He could not, therefore, marry her\nsister. He could not, therefore, marry her brother. He could not,\ntherefore, marry her sister’s brother. He could not marry her sister’s\nbrother’s sister. He could not marry her sister’s brother’s sister.\nHe could not marry her sister’s brother’s sister."
+    }
+  },
+  {
+    "source_file": "result_200.json",
+    "content": {
+      "model_id": "EleutherAI/pythia-410m-deduped",
+      "text_file": "2500_tokens.txt",
+      "device": "cpu",
+      "seed": 42,
+      "context_len": 200,
+      "target_len": 128,
+      "total_text_tokens": 2271,
+      "context_preview": " wishes for your health and happiness.” And with these words he hastily left the room, and Elizabeth heard him the next moment open the front door and quit the house. The tumult of her mind was now pa...",
+      "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+      "prefill_repeats_sec": [
+        0.21946591699088458,
+        0.2149213339871494,
+        0.2152142919949256,
+        0.2149068750004517,
+        0.21244762500282377
+      ],
+      "prefill_latency_sec": 0.21539120859524702,
+      "prefill_latency_ms": 215.391208595247,
+      "prefill_latency_ms_per_token": 1.076956042976235,
+      "prefill_padded_len": 208,
+      "target_avg_loss": 2.9697322845458984,
+      "target_perplexity": 19.48670200637101,
+      "tokens_scored": 128,
+      "padded_total_len": 336,
+      "pad_len": 8,
+      "decode_mode": "generate",
+      "decode_repeats_total_sec": [
+        36.045989332997124,
+        37.546248708007624,
+        38.37037454199162
+      ],
+      "decode_latency_total_sec_for_target": 37.32087086099879,
+      "decode_latency_total_ms_for_target": 37320.87086099879,
+      "decode_latency_sec_per_token": 0.29156930360155303,
+      "decode_latency_ms_per_token": 291.56930360155303,
+      "decode_tokens": 128.0,
+      "generated_text_preview": ", unmanly pride, was\nexcessively excited by the idea of her being married to him, and he\ncould not but be angry with her for having been so much in love with\nhim. He was not a man to be angry with a woman, and he was not a man\nto be angry with a woman who had been in love with him. He was not a\nman to be angry with a woman who had been in love with him. He was not\na man to be angry with a woman who had been in love with him. He was\nnot a man to be angry with a woman"
+    }
+  },
+  {
+    "source_file": "result_512.json",
+    "content": {
+      "model_id": "EleutherAI/pythia-410m-deduped",
+      "text_file": "2500_tokens.txt",
+      "device": "cpu",
+      "seed": 42,
+      "context_len": 512,
+      "target_len": 128,
+      "total_text_tokens": 2271,
+      "context_preview": " to speak with composure when she said,-- “You are mistaken, Mr. Darcy, if you suppose that the mode of your declaration affected me in any other way than as it spared me the concern which I might hav...",
+      "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+      "prefill_repeats_sec": [
+        0.4684612919954816,
+        0.4757932500069728,
+        0.4686344579968136,
+        0.47022445799666457,
+        0.46832145799999125
+      ],
+      "prefill_latency_sec": 0.47028698319918477,
+      "prefill_latency_ms": 470.28698319918476,
+      "prefill_latency_ms_per_token": 0.9185292640609077,
+      "prefill_padded_len": 512,
+      "target_avg_loss": 2.9243323802948,
+      "target_perplexity": 18.621789625259936,
+      "tokens_scored": 128,
+      "padded_total_len": 640,
+      "pad_len": 0,
+      "decode_mode": "generate",
+      "decode_repeats_total_sec": [
+        74.61818929199944,
+        75.71608166699298,
+        76.50943283300148
+      ],
+      "decode_latency_total_sec_for_target": 75.61456793066463,
+      "decode_latency_total_ms_for_target": 75614.56793066463,
+      "decode_latency_sec_per_token": 0.5907388119583175,
+      "decode_latency_ms_per_token": 590.7388119583175,
+      "decode_tokens": 128.0,
+      "generated_text_preview": " vanity, his selfishness,\nhis cruelty, his cruelty, his cruelty, his cruelty, his cruelty, his\ncruelty, his cruelty, his cruelty, his cruelty, his cruelty, his cruelty,\nhis cruelty, his cruelty, his cruelty, his cruelty, his cruelty, his\ncruelty, his cruelty, his cruelty, his cruelty, his cruelty, his cruelty,\nhis cruelty, his cruelty, his cruelty, his cruelty, his cruelty, his\ncruelty, his cruelty, his cruelty, his cruelty, his cruelty, his cruelty,\nhis cruelty, his cruelty, his cruelty, his"
+    }
+  },
+  {
+    "source_file": "result_1024.json",
+    "content": {
+      "model_id": "EleutherAI/pythia-410m-deduped",
+      "text_file": "2500_tokens.txt",
+      "device": "cpu",
+      "seed": 42,
+      "context_len": 1024,
+      "target_len": 128,
+      "total_text_tokens": 2271,
+      "context_preview": ". Long before it had taken place, my opinion of you was decided. Your character was unfolded in the recital which I received many months ago from Mr. Wickham. On this subject, what can you have to say...",
+      "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+      "prefill_repeats_sec": [
+        0.925001625000732,
+        0.933328958999482,
+        0.9150891250028508,
+        0.9248358750046464,
+        0.9390785420109751
+      ],
+      "prefill_latency_sec": 0.9274668252037372,
+      "prefill_latency_ms": 927.4668252037372,
+      "prefill_latency_ms_per_token": 0.9057293214880247,
+      "prefill_padded_len": 1024,
+      "target_avg_loss": 2.893590211868286,
+      "target_perplexity": 18.05802549760699,
+      "tokens_scored": 128,
+      "padded_total_len": 1152,
+      "pad_len": 0,
+      "decode_mode": "generate",
+      "decode_repeats_total_sec": [
+        146.50808995799161,
+        147.0275865829899,
+        148.82426950000809
+      ],
+      "decode_latency_total_sec_for_target": 147.45331534699653,
+      "decode_latency_total_ms_for_target": 147453.31534699653,
+      "decode_latency_sec_per_token": 1.1519790261484104,
+      "decode_latency_ms_per_token": 1151.9790261484104,
+      "decode_tokens": 128.0,
+      "generated_text_preview": " pride, his selfishness,\nhis cruelty, his cruelty, his cruelty, his cruelty, his cruelty, his\ncruelty, his cruelty, his cruelty, his cruelty, his cruelty, his cruelty,\nhis cruelty, his cruelty, his cruelty, his cruelty, his cruelty, his\ncruelty, his cruel, cruel, cruel, cruel, cruel, cruel, cruel, cruel,\ncruel, cruel, cruel, cruel, cruel, cruel, cruel, cruel, cruel, cruel,\ncruel, cruel, cruel, cruel, cruel, cruel, cruel, cruel, cruel, cruel,\ncru"
+    }
+  },
+  {
+    "source_file": "result_1536.json",
+    "content": {
+      "model_id": "EleutherAI/pythia-410m-deduped",
+      "text_file": "2500_tokens.txt",
+      "device": "cpu",
+      "seed": 42,
+      "context_len": 1536,
+      "target_len": 128,
+      "total_text_tokens": 2271,
+      "context_preview": ", he said,-- “And this is all the reply which I am to have the honour of expecting! I might, perhaps, wish to be informed why, with so little _endeavour_ at civility, I am thus rejected. But it is of ...",
+      "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+      "prefill_repeats_sec": [
+        1.4378077919973293,
+        1.4519668330030981,
+        1.4715293750050478,
+        1.5437701250048121,
+        1.4846782079985132
+      ],
+      "prefill_latency_sec": 1.4779504666017602,
+      "prefill_latency_ms": 1477.9504666017601,
+      "prefill_latency_ms_per_token": 0.9622073350271876,
+      "prefill_padded_len": 1536,
+      "target_avg_loss": 2.879746675491333,
+      "target_perplexity": 17.809760959163857,
+      "tokens_scored": 128,
+      "padded_total_len": 1664,
+      "pad_len": 0,
+      "decode_mode": "generate",
+      "decode_repeats_total_sec": [
+        217.64554500000668,
+        231.50399620900862,
+        248.55098841700237
+      ],
+      "decode_latency_total_sec_for_target": 232.56684320867257,
+      "decode_latency_total_ms_for_target": 232566.84320867257,
+      "decode_latency_sec_per_token": 1.8169284625677544,
+      "decode_latency_ms_per_token": 1816.9284625677544,
+      "decode_tokens": 128.0,
+      "generated_text_preview": " pride, was the cause of\nthis. He had been so long in the habit of despising her, that he had\nnever been able to conceive how he could have been so much the more\ndisposed to her, when he had been so long in the habit of despising her\nsister. He had been so long in the habit of despising her, that he had\nnever been able to conceive how he could have been so much the more\ndisposed to her, when he had been so long in the habit of despising her\nsister. He had been so long in the habit of despising"
+    }
+  },
+  {
+    "source_file": "result_2048.json",
+    "content": {
+      "model_id": "EleutherAI/pythia-410m-deduped",
+      "text_file": "2500_tokens.txt",
+      "device": "cpu",
+      "seed": 42,
+      "context_len": 2048,
+      "target_len": 128,
+      "total_text_tokens": 2271,
+      "context_preview": " family obstacles which judgment had always opposed to inclination, were dwelt on with a warmth which seemed due to the consequence he was wounding, but was very unlikely to recommend his suit. In spi...",
+      "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+      "prefill_repeats_sec": [
+        2.4193781669891905,
+        2.4983386669919128,
+        2.4679680420085788,
+        2.469927625003038,
+        2.4914056249981513
+      ],
+      "prefill_latency_sec": 2.4694036251981744,
+      "prefill_latency_ms": 2469.4036251981743,
+      "prefill_latency_ms_per_token": 1.205763488866296,
+      "prefill_padded_len": 2048,
+      "target_avg_loss": 2.8730952739715576,
+      "target_perplexity": 17.691694178120457,
+      "tokens_scored": 128,
+      "padded_total_len": 2176,
+      "pad_len": 0,
+      "decode_mode": "generate",
+      "decode_repeats_total_sec": [
+        335.53729574999306,
+        334.3049284169974,
+        336.31133175001014
+      ],
+      "decode_latency_total_sec_for_target": 335.3845186390002,
+      "decode_latency_total_ms_for_target": 335384.5186390002,
+      "decode_latency_sec_per_token": 2.620191551867189,
+      "decode_latency_ms_per_token": 2620.191551867189,
+      "decode_tokens": 128.0,
+      "generated_text_preview": " selfishness, his\nunjustifiable cruelty, his uncharitable and unfeeling cruelty, were\nstill more shocking. She could not but feel that she had been the\nvictim of a most cruel and unjustifiable passion. She could not but\nfeel that she had been the victim of a most cruel and unjustifiable\npassion. She could not but feel that she had been the victim of a\nmost cruel and unjustifiable passion. She could not but feel that she\nhad been the victim of a most cruel and unjustifiable passion. She\ncould not"
+    }
+  }
+]

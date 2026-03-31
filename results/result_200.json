@@ -1,0 +1,39 @@
+{
+  "model_id": "RetentionLabs/TTT-Linear-350M-Base-Books-2k",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 200,
+  "target_len": 128,
+  "total_text_tokens": 2452,
+  "context_preview": "heard him the next moment open the front door and quit the house. The tumult of her mind was now painfully great. She knew not how to support herself, and, from actual weakness, sat down and cried for...",
+  "target_preview": "with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. Wickham, his cruelty towards whom he had not atte...",
+  "prefill_repeats_sec": [
+    1.3163533339975402,
+    1.3102996250090655,
+    1.3180691250017844,
+    1.3248288340109866,
+    1.3344384159718174
+  ],
+  "prefill_latency_sec": 1.3207978667982387,
+  "prefill_latency_ms": 1320.7978667982388,
+  "prefill_latency_ms_per_token": 6.603989333991194,
+  "prefill_padded_len": 208,
+  "target_avg_loss": 2.684114933013916,
+  "target_perplexity": 14.64523362965615,
+  "tokens_scored": 128,
+  "padded_total_len": 336,
+  "pad_len": 8,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    200.45501320800395,
+    203.68782941700192,
+    208.47351824998623
+  ],
+  "decode_latency_total_sec_for_target": 204.20545362499738,
+  "decode_latency_total_ms_for_target": 204205.45362499738,
+  "decode_latency_sec_per_token": 1.595355106445292,
+  "decode_latency_ms_per_token": 1595.355106445292,
+  "decode_tokens": 128.0,
+  "generated_text_preview": " \n# Contents\n\n## Plan Your Trip\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Dr"
+}

@@ -1,0 +1,39 @@
+{
+  "model_id": "RetentionLabs/TTT-Linear-350M-Base-Books-2k",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 2048,
+  "target_len": 128,
+  "total_text_tokens": 2452,
+  "context_preview": "; and with expressing his hope that it would now be rewarded by her acceptance of his hand. As he said this she could easily see that he had no doubt of a favourable answer. He _spoke_ of apprehension...",
+  "target_preview": "with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. Wickham, his cruelty towards whom he had not atte...",
+  "prefill_repeats_sec": [
+    6.791112666018307,
+    6.88708216699888,
+    7.013993875007145,
+    7.2532056250202,
+    7.267992167006014
+  ],
+  "prefill_latency_sec": 7.0426773000101095,
+  "prefill_latency_ms": 7042.677300010109,
+  "prefill_latency_ms_per_token": 3.438807275395561,
+  "prefill_padded_len": 2048,
+  "target_avg_loss": 2.566335678100586,
+  "target_perplexity": 13.018034666334339,
+  "tokens_scored": 128,
+  "padded_total_len": 2176,
+  "pad_len": 0,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    948.9521538749977,
+    907.6538189580024,
+    953.3712389579741
+  ],
+  "decode_latency_total_sec_for_target": 936.6590705969915,
+  "decode_latency_total_ms_for_target": 936659.0705969915,
+  "decode_latency_sec_per_token": 7.317648989038996,
+  "decode_latency_ms_per_token": 7317.648989038996,
+  "decode_tokens": 128.0,
+  "generated_text_preview": ", were too strong for her. She could not bear to hear\nhim talk of his past conduct, and she could not endure to hear him\nspeak of it. She was too much agitated to listen to anything else.\n\nThe next morning she was obliged to go to church, and she found Mr.\nDarcy alone. He had been absent from home for some days, and had\nreturned to town, where he had spent the night. He had been very\nunwell, and had been unable to attend to his business. Elizabeth was\nvery anxious about him, and she was glad to"
+}

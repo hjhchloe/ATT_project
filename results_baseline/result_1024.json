@@ -1,0 +1,39 @@
+{
+  "model_id": "EleutherAI/pythia-410m-deduped",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 1024,
+  "target_len": 128,
+  "total_text_tokens": 2271,
+  "context_preview": ". Long before it had taken place, my opinion of you was decided. Your character was unfolded in the recital which I received many months ago from Mr. Wickham. On this subject, what can you have to say...",
+  "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+  "prefill_repeats_sec": [
+    0.925001625000732,
+    0.933328958999482,
+    0.9150891250028508,
+    0.9248358750046464,
+    0.9390785420109751
+  ],
+  "prefill_latency_sec": 0.9274668252037372,
+  "prefill_latency_ms": 927.4668252037372,
+  "prefill_latency_ms_per_token": 0.9057293214880247,
+  "prefill_padded_len": 1024,
+  "target_avg_loss": 2.893590211868286,
+  "target_perplexity": 18.05802549760699,
+  "tokens_scored": 128,
+  "padded_total_len": 1152,
+  "pad_len": 0,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    146.50808995799161,
+    147.0275865829899,
+    148.82426950000809
+  ],
+  "decode_latency_total_sec_for_target": 147.45331534699653,
+  "decode_latency_total_ms_for_target": 147453.31534699653,
+  "decode_latency_sec_per_token": 1.1519790261484104,
+  "decode_latency_ms_per_token": 1151.9790261484104,
+  "decode_tokens": 128.0,
+  "generated_text_preview": " pride, his selfishness,\nhis cruelty, his cruelty, his cruelty, his cruelty, his cruelty, his\ncruelty, his cruelty, his cruelty, his cruelty, his cruelty, his cruelty,\nhis cruelty, his cruelty, his cruelty, his cruelty, his cruelty, his\ncruelty, his cruel, cruel, cruel, cruel, cruel, cruel, cruel, cruel,\ncruel, cruel, cruel, cruel, cruel, cruel, cruel, cruel, cruel, cruel,\ncruel, cruel, cruel, cruel, cruel, cruel, cruel, cruel, cruel, cruel,\ncru"
+}

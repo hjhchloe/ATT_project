@@ -1,0 +1,39 @@
+{
+  "model_id": "state-spaces/mamba-370m-hf",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 1024,
+  "target_len": 128,
+  "total_text_tokens": 2271,
+  "context_preview": ". Long before it had taken place, my opinion of you was decided. Your character was unfolded in the recital which I received many months ago from Mr. Wickham. On this subject, what can you have to say...",
+  "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+  "prefill_repeats_sec": [
+    5.015309499998693,
+    5.103002707997803,
+    5.265317000001232,
+    5.401938834002067,
+    5.3895756250021805
+  ],
+  "prefill_latency_sec": 5.235028733400395,
+  "prefill_latency_ms": 5235.028733400395,
+  "prefill_latency_ms_per_token": 5.112332747461323,
+  "prefill_padded_len": 1024,
+  "target_avg_loss": 2.778146982192993,
+  "target_perplexity": 16.08917977183351,
+  "tokens_scored": 128,
+  "padded_total_len": 1152,
+  "pad_len": 0,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    1393.9430868749987,
+    1084.562173667,
+    1115.403524166999
+  ],
+  "decode_latency_total_sec_for_target": 1197.9695949029992,
+  "decode_latency_total_ms_for_target": 1197969.5949029992,
+  "decode_latency_sec_per_token": 9.359137460179682,
+  "decode_latency_ms_per_token": 9359.137460179682,
+  "decode_tokens": 128.0,
+  "generated_text_preview": " pride, had been so\nunconsciously wounded, that it was now impossible for her to feel any\nother feeling than that of indignation. She had been so long in\nexpecting this, that she could not now be surprised at it. She had\nexpected it, and she had been prepared for it. She had been prepared\nfor it, and she had been prepared for it, and she had been prepared for\nit. She had been prepared for it, and she had been prepared for it, and\nshe had been prepared for it, and she had been prepared for it, an"
+}

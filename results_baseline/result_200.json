@@ -1,0 +1,39 @@
+{
+  "model_id": "EleutherAI/pythia-410m-deduped",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 200,
+  "target_len": 128,
+  "total_text_tokens": 2271,
+  "context_preview": " wishes for your health and happiness.” And with these words he hastily left the room, and Elizabeth heard him the next moment open the front door and quit the house. The tumult of her mind was now pa...",
+  "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+  "prefill_repeats_sec": [
+    0.21946591699088458,
+    0.2149213339871494,
+    0.2152142919949256,
+    0.2149068750004517,
+    0.21244762500282377
+  ],
+  "prefill_latency_sec": 0.21539120859524702,
+  "prefill_latency_ms": 215.391208595247,
+  "prefill_latency_ms_per_token": 1.076956042976235,
+  "prefill_padded_len": 208,
+  "target_avg_loss": 2.9697322845458984,
+  "target_perplexity": 19.48670200637101,
+  "tokens_scored": 128,
+  "padded_total_len": 336,
+  "pad_len": 8,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    36.045989332997124,
+    37.546248708007624,
+    38.37037454199162
+  ],
+  "decode_latency_total_sec_for_target": 37.32087086099879,
+  "decode_latency_total_ms_for_target": 37320.87086099879,
+  "decode_latency_sec_per_token": 0.29156930360155303,
+  "decode_latency_ms_per_token": 291.56930360155303,
+  "decode_tokens": 128.0,
+  "generated_text_preview": ", unmanly pride, was\nexcessively excited by the idea of her being married to him, and he\ncould not but be angry with her for having been so much in love with\nhim. He was not a man to be angry with a woman, and he was not a man\nto be angry with a woman who had been in love with him. He was not a\nman to be angry with a woman who had been in love with him. He was not\na man to be angry with a woman who had been in love with him. He was\nnot a man to be angry with a woman"
+}

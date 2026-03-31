@@ -1,0 +1,39 @@
+{
+  "model_id": "RetentionLabs/TTT-Linear-350M-Base-Books-2k",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 512,
+  "target_len": 128,
+  "total_text_tokens": 2452,
+  "context_preview": " concern which I might have felt in refusing you, had you behaved in a more gentlemanlike manner.” She saw him start at this; but he said nothing, and she continued,-- “You could not have made me the ...",
+  "target_preview": "with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. Wickham, his cruelty towards whom he had not atte...",
+  "prefill_repeats_sec": [
+    1.9315015409956686,
+    1.9840768339927308,
+    1.971741833986016,
+    1.9735037499922328,
+    2.0233364169835113
+  ],
+  "prefill_latency_sec": 1.976832075190032,
+  "prefill_latency_ms": 1976.832075190032,
+  "prefill_latency_ms_per_token": 3.861000146855531,
+  "prefill_padded_len": 512,
+  "target_avg_loss": 2.655280113220215,
+  "target_perplexity": 14.22897122410572,
+  "tokens_scored": 128,
+  "padded_total_len": 640,
+  "pad_len": 0,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    261.85764708399074,
+    234.2025458329881,
+    270.2787556250114
+  ],
+  "decode_latency_total_sec_for_target": 255.44631618066342,
+  "decode_latency_total_ms_for_target": 255446.31618066342,
+  "decode_latency_sec_per_token": 1.995674345161433,
+  "decode_latency_ms_per_token": 1995.674345161433,
+  "decode_tokens": 128.0,
+  "generated_text_preview": ", were too much for her. She rose from her seat, and\nwalked to the window, where she stood gazing out upon the street, and\nthen turned to him, and said, “I am sorry, Mr. Darcy, that I have\nfallen into such a state of mind. I cannot help it. I am not worthy of\nyou.”\n\nHe did not answer, but walked slowly back to the table, and sat down\nthere, and remained there for some minutes, looking at her with a look\nof deep and searching inquiry. He seemed to be thinking deeply, and\n"
+}

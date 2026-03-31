@@ -1,0 +1,39 @@
+{
+  "model_id": "RetentionLabs/TTT-Linear-350M-Base-Books-2k",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 1536,
+  "target_len": 128,
+  "total_text_tokens": 2452,
+  "context_preview": "_ uncivil? But I have other provocations. You know I have. Had not my own feelings decided against you, had they been indifferent, or had they even been favourable, do you think that any consideration...",
+  "target_preview": "with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. Wickham, his cruelty towards whom he had not atte...",
+  "prefill_repeats_sec": [
+    5.137706332985545,
+    5.235930750000989,
+    5.2961987080052495,
+    5.441389458021149,
+    5.686610458011273
+  ],
+  "prefill_latency_sec": 5.359567141404841,
+  "prefill_latency_ms": 5359.567141404841,
+  "prefill_latency_ms_per_token": 3.48930152435211,
+  "prefill_padded_len": 1536,
+  "target_avg_loss": 2.5642902851104736,
+  "target_perplexity": 12.991434882262363,
+  "tokens_scored": 128,
+  "padded_total_len": 1664,
+  "pad_len": 0,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    742.5160497920006,
+    698.6051804999879,
+    743.0834876660083
+  ],
+  "decode_latency_total_sec_for_target": 728.0682393193323,
+  "decode_latency_total_ms_for_target": 728068.2393193323,
+  "decode_latency_sec_per_token": 5.6880331196822835,
+  "decode_latency_ms_per_token": 5688.0331196822835,
+  "decode_tokens": 128.0,
+  "generated_text_preview": ", were too strong for her. She could not bear to see\nhis face again. She could not endure to hear his voice, and to hear his\nvoice again. She could not endure to hear his voice again. She could\nnot endure to hear his voice again. She could not endure to hear his\nname mentioned again. She could not endure to hear his name again. She\ncould not endure to hear his name again. She could not endure to hear\nanything about him. She could not endure to hear any thing about him.\nShe could not endure to he"
+}

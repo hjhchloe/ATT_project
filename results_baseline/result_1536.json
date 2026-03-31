@@ -1,0 +1,39 @@
+{
+  "model_id": "EleutherAI/pythia-410m-deduped",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 1536,
+  "target_len": 128,
+  "total_text_tokens": 2271,
+  "context_preview": ", he said,-- “And this is all the reply which I am to have the honour of expecting! I might, perhaps, wish to be informed why, with so little _endeavour_ at civility, I am thus rejected. But it is of ...",
+  "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+  "prefill_repeats_sec": [
+    1.4378077919973293,
+    1.4519668330030981,
+    1.4715293750050478,
+    1.5437701250048121,
+    1.4846782079985132
+  ],
+  "prefill_latency_sec": 1.4779504666017602,
+  "prefill_latency_ms": 1477.9504666017601,
+  "prefill_latency_ms_per_token": 0.9622073350271876,
+  "prefill_padded_len": 1536,
+  "target_avg_loss": 2.879746675491333,
+  "target_perplexity": 17.809760959163857,
+  "tokens_scored": 128,
+  "padded_total_len": 1664,
+  "pad_len": 0,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    217.64554500000668,
+    231.50399620900862,
+    248.55098841700237
+  ],
+  "decode_latency_total_sec_for_target": 232.56684320867257,
+  "decode_latency_total_ms_for_target": 232566.84320867257,
+  "decode_latency_sec_per_token": 1.8169284625677544,
+  "decode_latency_ms_per_token": 1816.9284625677544,
+  "decode_tokens": 128.0,
+  "generated_text_preview": " pride, was the cause of\nthis. He had been so long in the habit of despising her, that he had\nnever been able to conceive how he could have been so much the more\ndisposed to her, when he had been so long in the habit of despising her\nsister. He had been so long in the habit of despising her, that he had\nnever been able to conceive how he could have been so much the more\ndisposed to her, when he had been so long in the habit of despising her\nsister. He had been so long in the habit of despising"
+}

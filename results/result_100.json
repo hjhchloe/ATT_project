@@ -1,0 +1,39 @@
+{
+  "model_id": "RetentionLabs/TTT-Linear-350M-Base-Books-2k",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 100,
+  "target_len": 128,
+  "total_text_tokens": 2452,
+  "context_preview": "for so many months! so much in love as to wish to marry her in spite of all the objections which had made him prevent his friend’s marrying her sister, and which must appear at least with equal force ...",
+  "target_preview": "with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. Wickham, his cruelty towards whom he had not atte...",
+  "prefill_repeats_sec": [
+    1.0239436670090072,
+    0.9742723749950528,
+    0.9695105419959873,
+    0.96607795797172,
+    0.9920855409873184
+  ],
+  "prefill_latency_sec": 0.9851780165918171,
+  "prefill_latency_ms": 985.1780165918171,
+  "prefill_latency_ms_per_token": 9.851780165918171,
+  "prefill_padded_len": 112,
+  "target_avg_loss": 2.7541563510894775,
+  "target_perplexity": 15.7077834568749,
+  "tokens_scored": 128,
+  "padded_total_len": 240,
+  "pad_len": 12,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    176.5401803329878,
+    185.75768204100314,
+    180.80396066600224
+  ],
+  "decode_latency_total_sec_for_target": 181.03394101333106,
+  "decode_latency_total_ms_for_target": 181033.94101333106,
+  "decode_latency_sec_per_token": 1.414327664166649,
+  "decode_latency_ms_per_token": 1414.327664166649,
+  "decode_tokens": 128.0,
+  "generated_text_preview": " \n# Contents\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n##"
+}

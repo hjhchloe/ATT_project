@@ -1,0 +1,254 @@
+[
+  {
+    "source_file": "result_100.json",
+    "content": {
+      "model_id": "RetentionLabs/TTT-Linear-350M-Base-Books-2k",
+      "text_file": "2500_tokens.txt",
+      "device": "cpu",
+      "seed": 42,
+      "context_len": 100,
+      "target_len": 128,
+      "total_text_tokens": 2452,
+      "context_preview": "for so many months! so much in love as to wish to marry her in spite of all the objections which had made him prevent his friend’s marrying her sister, and which must appear at least with equal force ...",
+      "target_preview": "with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. Wickham, his cruelty towards whom he had not atte...",
+      "prefill_repeats_sec": [
+        1.0239436670090072,
+        0.9742723749950528,
+        0.9695105419959873,
+        0.96607795797172,
+        0.9920855409873184
+      ],
+      "prefill_latency_sec": 0.9851780165918171,
+      "prefill_latency_ms": 985.1780165918171,
+      "prefill_latency_ms_per_token": 9.851780165918171,
+      "prefill_padded_len": 112,
+      "target_avg_loss": 2.7541563510894775,
+      "target_perplexity": 15.7077834568749,
+      "tokens_scored": 128,
+      "padded_total_len": 240,
+      "pad_len": 12,
+      "decode_mode": "generate",
+      "decode_repeats_total_sec": [
+        176.5401803329878,
+        185.75768204100314,
+        180.80396066600224
+      ],
+      "decode_latency_total_sec_for_target": 181.03394101333106,
+      "decode_latency_total_ms_for_target": 181033.94101333106,
+      "decode_latency_sec_per_token": 1.414327664166649,
+      "decode_latency_ms_per_token": 1414.327664166649,
+      "decode_tokens": 128.0,
+      "generated_text_preview": " \n# Contents\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n###\n\n##"
+    }
+  },
+  {
+    "source_file": "result_200.json",
+    "content": {
+      "model_id": "RetentionLabs/TTT-Linear-350M-Base-Books-2k",
+      "text_file": "2500_tokens.txt",
+      "device": "cpu",
+      "seed": 42,
+      "context_len": 200,
+      "target_len": 128,
+      "total_text_tokens": 2452,
+      "context_preview": "heard him the next moment open the front door and quit the house. The tumult of her mind was now painfully great. She knew not how to support herself, and, from actual weakness, sat down and cried for...",
+      "target_preview": "with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. Wickham, his cruelty towards whom he had not atte...",
+      "prefill_repeats_sec": [
+        1.3163533339975402,
+        1.3102996250090655,
+        1.3180691250017844,
+        1.3248288340109866,
+        1.3344384159718174
+      ],
+      "prefill_latency_sec": 1.3207978667982387,
+      "prefill_latency_ms": 1320.7978667982388,
+      "prefill_latency_ms_per_token": 6.603989333991194,
+      "prefill_padded_len": 208,
+      "target_avg_loss": 2.684114933013916,
+      "target_perplexity": 14.64523362965615,
+      "tokens_scored": 128,
+      "padded_total_len": 336,
+      "pad_len": 8,
+      "decode_mode": "generate",
+      "decode_repeats_total_sec": [
+        200.45501320800395,
+        203.68782941700192,
+        208.47351824998623
+      ],
+      "decode_latency_total_sec_for_target": 204.20545362499738,
+      "decode_latency_total_ms_for_target": 204205.45362499738,
+      "decode_latency_sec_per_token": 1.595355106445292,
+      "decode_latency_ms_per_token": 1595.355106445292,
+      "decode_tokens": 128.0,
+      "generated_text_preview": " \n# Contents\n\n## Plan Your Trip\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Drink\n\n### Welcome to the World of Food & Dr"
+    }
+  },
+  {
+    "source_file": "result_512.json",
+    "content": {
+      "model_id": "RetentionLabs/TTT-Linear-350M-Base-Books-2k",
+      "text_file": "2500_tokens.txt",
+      "device": "cpu",
+      "seed": 42,
+      "context_len": 512,
+      "target_len": 128,
+      "total_text_tokens": 2452,
+      "context_preview": " concern which I might have felt in refusing you, had you behaved in a more gentlemanlike manner.” She saw him start at this; but he said nothing, and she continued,-- “You could not have made me the ...",
+      "target_preview": "with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. Wickham, his cruelty towards whom he had not atte...",
+      "prefill_repeats_sec": [
+        1.9315015409956686,
+        1.9840768339927308,
+        1.971741833986016,
+        1.9735037499922328,
+        2.0233364169835113
+      ],
+      "prefill_latency_sec": 1.976832075190032,
+      "prefill_latency_ms": 1976.832075190032,
+      "prefill_latency_ms_per_token": 3.861000146855531,
+      "prefill_padded_len": 512,
+      "target_avg_loss": 2.655280113220215,
+      "target_perplexity": 14.22897122410572,
+      "tokens_scored": 128,
+      "padded_total_len": 640,
+      "pad_len": 0,
+      "decode_mode": "generate",
+      "decode_repeats_total_sec": [
+        261.85764708399074,
+        234.2025458329881,
+        270.2787556250114
+      ],
+      "decode_latency_total_sec_for_target": 255.44631618066342,
+      "decode_latency_total_ms_for_target": 255446.31618066342,
+      "decode_latency_sec_per_token": 1.995674345161433,
+      "decode_latency_ms_per_token": 1995.674345161433,
+      "decode_tokens": 128.0,
+      "generated_text_preview": ", were too much for her. She rose from her seat, and\nwalked to the window, where she stood gazing out upon the street, and\nthen turned to him, and said, “I am sorry, Mr. Darcy, that I have\nfallen into such a state of mind. I cannot help it. I am not worthy of\nyou.”\n\nHe did not answer, but walked slowly back to the table, and sat down\nthere, and remained there for some minutes, looking at her with a look\nof deep and searching inquiry. He seemed to be thinking deeply, and\n"
+    }
+  },
+  {
+    "source_file": "result_1024.json",
+    "content": {
+      "model_id": "RetentionLabs/TTT-Linear-350M-Base-Books-2k",
+      "text_file": "2500_tokens.txt",
+      "device": "cpu",
+      "seed": 42,
+      "context_len": 1024,
+      "target_len": 128,
+      "total_text_tokens": 2452,
+      "context_preview": "concerns,” said Darcy, in a less tranquil tone, and with a heightened colour. “Who that knows what his misfortunes have been can help feeling an interest in him?” “His misfortunes!” repeated Darcy, co...",
+      "target_preview": "with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. Wickham, his cruelty towards whom he had not atte...",
+      "prefill_repeats_sec": [
+        3.5770526669803075,
+        2.9671259580063634,
+        2.6546774589805864,
+        2.4945880830055103,
+        2.538525290990947
+      ],
+      "prefill_latency_sec": 2.8463938915927427,
+      "prefill_latency_ms": 2846.393891592743,
+      "prefill_latency_ms_per_token": 2.779681534758538,
+      "prefill_padded_len": 1024,
+      "target_avg_loss": 2.6062026023864746,
+      "target_perplexity": 13.54750777529645,
+      "tokens_scored": 128,
+      "padded_total_len": 1152,
+      "pad_len": 0,
+      "decode_mode": "generate",
+      "decode_repeats_total_sec": [
+        516.2113207919756,
+        527.7641315409855,
+        488.6991106669884
+      ],
+      "decode_latency_total_sec_for_target": 510.8915209999832,
+      "decode_latency_total_ms_for_target": 510891.5209999832,
+      "decode_latency_sec_per_token": 3.9913400078123686,
+      "decode_latency_ms_per_token": 3991.3400078123686,
+      "decode_tokens": 128.0,
+      "generated_text_preview": ", were too much for her. She was too much agitated\nto think of anything else. She rose from her seat, and, going to the\nwindow, threw herself upon the bed, and burst into tears.\n\n\n\n\nCHAPTER XXVIII.\n\n\nThe next morning, after breakfast, Elizabeth was again alone with her\nhusband. He was sitting in the library, reading a letter, and she\nstopped him, saying,--\n\n“I have something to say to you, sir.”\n\nHe started, and looked at her with surprise.\n\n“What is it"
+    }
+  },
+  {
+    "source_file": "result_1536.json",
+    "content": {
+      "model_id": "RetentionLabs/TTT-Linear-350M-Base-Books-2k",
+      "text_file": "2500_tokens.txt",
+      "device": "cpu",
+      "seed": 42,
+      "context_len": 1536,
+      "target_len": 128,
+      "total_text_tokens": 2452,
+      "context_preview": "_ uncivil? But I have other provocations. You know I have. Had not my own feelings decided against you, had they been indifferent, or had they even been favourable, do you think that any consideration...",
+      "target_preview": "with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. Wickham, his cruelty towards whom he had not atte...",
+      "prefill_repeats_sec": [
+        5.137706332985545,
+        5.235930750000989,
+        5.2961987080052495,
+        5.441389458021149,
+        5.686610458011273
+      ],
+      "prefill_latency_sec": 5.359567141404841,
+      "prefill_latency_ms": 5359.567141404841,
+      "prefill_latency_ms_per_token": 3.48930152435211,
+      "prefill_padded_len": 1536,
+      "target_avg_loss": 2.5642902851104736,
+      "target_perplexity": 12.991434882262363,
+      "tokens_scored": 128,
+      "padded_total_len": 1664,
+      "pad_len": 0,
+      "decode_mode": "generate",
+      "decode_repeats_total_sec": [
+        742.5160497920006,
+        698.6051804999879,
+        743.0834876660083
+      ],
+      "decode_latency_total_sec_for_target": 728.0682393193323,
+      "decode_latency_total_ms_for_target": 728068.2393193323,
+      "decode_latency_sec_per_token": 5.6880331196822835,
+      "decode_latency_ms_per_token": 5688.0331196822835,
+      "decode_tokens": 128.0,
+      "generated_text_preview": ", were too strong for her. She could not bear to see\nhis face again. She could not endure to hear his voice, and to hear his\nvoice again. She could not endure to hear his voice again. She could\nnot endure to hear his voice again. She could not endure to hear his\nname mentioned again. She could not endure to hear his name again. She\ncould not endure to hear his name again. She could not endure to hear\nanything about him. She could not endure to hear any thing about him.\nShe could not endure to he"
+    }
+  },
+  {
+    "source_file": "result_2048.json",
+    "content": {
+      "model_id": "RetentionLabs/TTT-Linear-350M-Base-Books-2k",
+      "text_file": "2500_tokens.txt",
+      "device": "cpu",
+      "seed": 42,
+      "context_len": 2048,
+      "target_len": 128,
+      "total_text_tokens": 2452,
+      "context_preview": "; and with expressing his hope that it would now be rewarded by her acceptance of his hand. As he said this she could easily see that he had no doubt of a favourable answer. He _spoke_ of apprehension...",
+      "target_preview": "with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. Wickham, his cruelty towards whom he had not atte...",
+      "prefill_repeats_sec": [
+        6.791112666018307,
+        6.88708216699888,
+        7.013993875007145,
+        7.2532056250202,
+        7.267992167006014
+      ],
+      "prefill_latency_sec": 7.0426773000101095,
+      "prefill_latency_ms": 7042.677300010109,
+      "prefill_latency_ms_per_token": 3.438807275395561,
+      "prefill_padded_len": 2048,
+      "target_avg_loss": 2.566335678100586,
+      "target_perplexity": 13.018034666334339,
+      "tokens_scored": 128,
+      "padded_total_len": 2176,
+      "pad_len": 0,
+      "decode_mode": "generate",
+      "decode_repeats_total_sec": [
+        948.9521538749977,
+        907.6538189580024,
+        953.3712389579741
+      ],
+      "decode_latency_total_sec_for_target": 936.6590705969915,
+      "decode_latency_total_ms_for_target": 936659.0705969915,
+      "decode_latency_sec_per_token": 7.317648989038996,
+      "decode_latency_ms_per_token": 7317.648989038996,
+      "decode_tokens": 128.0,
+      "generated_text_preview": ", were too strong for her. She could not bear to hear\nhim talk of his past conduct, and she could not endure to hear him\nspeak of it. She was too much agitated to listen to anything else.\n\nThe next morning she was obliged to go to church, and she found Mr.\nDarcy alone. He had been absent from home for some days, and had\nreturned to town, where he had spent the night. He had been very\nunwell, and had been unable to attend to his business. Elizabeth was\nvery anxious about him, and she was glad to"
+    }
+  }
+]

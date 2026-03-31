@@ -1,0 +1,39 @@
+{
+  "model_id": "state-spaces/mamba-370m-hf",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 1536,
+  "target_len": 128,
+  "total_text_tokens": 2271,
+  "context_preview": ", he said,-- “And this is all the reply which I am to have the honour of expecting! I might, perhaps, wish to be informed why, with so little _endeavour_ at civility, I am thus rejected. But it is of ...",
+  "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+  "prefill_repeats_sec": [
+    8.954209625000658,
+    9.079033333000552,
+    9.060871500001667,
+    9.08553808400029,
+    9.470283875001769
+  ],
+  "prefill_latency_sec": 9.129987283400988,
+  "prefill_latency_ms": 9129.987283400988,
+  "prefill_latency_ms_per_token": 5.944002137630851,
+  "prefill_padded_len": 1536,
+  "target_avg_loss": 2.76590633392334,
+  "target_perplexity": 15.893438227046826,
+  "tokens_scored": 128,
+  "padded_total_len": 1664,
+  "pad_len": 0,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    1593.5239055419988,
+    1484.7620315839995,
+    1483.6645891669978
+  ],
+  "decode_latency_total_sec_for_target": 1520.6501754309986,
+  "decode_latency_total_ms_for_target": 1520650.1754309987,
+  "decode_latency_sec_per_token": 11.880079495554677,
+  "decode_latency_ms_per_token": 11880.079495554677,
+  "decode_tokens": 128.0,
+  "generated_text_preview": " pride, had been the cause\nof all this. He had been the cause of her being so much in love with\nhim, and she had been the cause of his being so much in love with her.\nShe had been the cause of his being so much in love with her, and she\nwas the cause of his being so much in love with her.\nShe was now in a state of extreme agitation, and she could not help\nthinking of the consequences of her conduct. She had been so much in\nlove with him, that she had been so much in love with him, that she had\nb"
+}

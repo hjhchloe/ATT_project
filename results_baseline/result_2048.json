@@ -1,0 +1,39 @@
+{
+  "model_id": "EleutherAI/pythia-410m-deduped",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 2048,
+  "target_len": 128,
+  "total_text_tokens": 2271,
+  "context_preview": " family obstacles which judgment had always opposed to inclination, were dwelt on with a warmth which seemed due to the consequence he was wounding, but was very unlikely to recommend his suit. In spi...",
+  "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+  "prefill_repeats_sec": [
+    2.4193781669891905,
+    2.4983386669919128,
+    2.4679680420085788,
+    2.469927625003038,
+    2.4914056249981513
+  ],
+  "prefill_latency_sec": 2.4694036251981744,
+  "prefill_latency_ms": 2469.4036251981743,
+  "prefill_latency_ms_per_token": 1.205763488866296,
+  "prefill_padded_len": 2048,
+  "target_avg_loss": 2.8730952739715576,
+  "target_perplexity": 17.691694178120457,
+  "tokens_scored": 128,
+  "padded_total_len": 2176,
+  "pad_len": 0,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    335.53729574999306,
+    334.3049284169974,
+    336.31133175001014
+  ],
+  "decode_latency_total_sec_for_target": 335.3845186390002,
+  "decode_latency_total_ms_for_target": 335384.5186390002,
+  "decode_latency_sec_per_token": 2.620191551867189,
+  "decode_latency_ms_per_token": 2620.191551867189,
+  "decode_tokens": 128.0,
+  "generated_text_preview": " selfishness, his\nunjustifiable cruelty, his uncharitable and unfeeling cruelty, were\nstill more shocking. She could not but feel that she had been the\nvictim of a most cruel and unjustifiable passion. She could not but\nfeel that she had been the victim of a most cruel and unjustifiable\npassion. She could not but feel that she had been the victim of a\nmost cruel and unjustifiable passion. She could not but feel that she\nhad been the victim of a most cruel and unjustifiable passion. She\ncould not"
+}

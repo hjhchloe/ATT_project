@@ -1,0 +1,39 @@
+{
+  "model_id": "state-spaces/mamba-370m-hf",
+  "text_file": "2500_tokens.txt",
+  "device": "cpu",
+  "seed": 42,
+  "context_len": 512,
+  "target_len": 128,
+  "total_text_tokens": 2271,
+  "context_preview": " to speak with composure when she said,-- “You are mistaken, Mr. Darcy, if you suppose that the mode of your declaration affected me in any other way than as it spared me the concern which I might hav...",
+  "target_preview": " pride, his shameless avowal of what he had done with respect to Jane, his unpardonable assurance in acknowledging, though he could not justify it, and the unfeeling manner which he had mentioned Mr. ...",
+  "prefill_repeats_sec": [
+    2.7834472079994157,
+    2.7757065410005453,
+    2.783185333999427,
+    2.8337102090008557,
+    2.8121914160001324
+  ],
+  "prefill_latency_sec": 2.7976481416000754,
+  "prefill_latency_ms": 2797.648141600075,
+  "prefill_latency_ms_per_token": 5.464156526562647,
+  "prefill_padded_len": 512,
+  "target_avg_loss": 2.8350436687469482,
+  "target_perplexity": 17.031144012875714,
+  "tokens_scored": 128,
+  "padded_total_len": 640,
+  "pad_len": 0,
+  "decode_mode": "generate",
+  "decode_repeats_total_sec": [
+    665.1047371249988,
+    568.084833375,
+    706.7093768339982
+  ],
+  "decode_latency_total_sec_for_target": 646.6329824446657,
+  "decode_latency_total_ms_for_target": 646632.9824446656,
+  "decode_latency_sec_per_token": 5.051820175348951,
+  "decode_latency_ms_per_token": 5051.82017534895,
+  "decode_tokens": 128.0,
+  "generated_text_preview": " pride, had been so strong\nthat he had not been able to feel that he had been in love with her,\nand that she had been in love with him. She had been in love with him\nfor years, and had never felt that he was in love with her. She had\nnever been in love with him, and had never felt that he was in love\nwith her. She had never been in love with him, and had never felt that\nhe was in love with her. She had never been in love with him, and had\nnever felt that he was in love with her. She had never"
+}
